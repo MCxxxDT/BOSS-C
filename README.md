@@ -1,80 +1,138 @@
 <div align="center">
 
-<img src="assets/app-icon-dark.png" width="112" height="112" alt="BOSS-C Logo" />
+<img src="assets/app-icon-dark.png" width="108" height="108" alt="BOSS-C Logo" />
 
 <h1>BOSS-C</h1>
 
-<p><strong>求职智能体桌面工作台（Windows x64）</strong><br/>极简液态玻璃交互 · 防封安全护航 · 签名在线自更新</p>
+<p><strong>基于自研 OONE 内核与原生 Raw CDP 的 AI 桌面求职辅助研究项目（Windows x64）</strong><br/>独立会话上下文 · 思考与工具调用全透明 · 按岗定制破冰 · 高敏动作人工拍板</p>
 
 <p>
   <a href="https://github.com/MCxxxDT/BOSS-C/releases/tag/v0.0.1-beta.1">
     <img src="https://img.shields.io/badge/version-v0.0.1--beta.1-18181b?style=flat-square" alt="Version" />
   </a>
-  <img src="https://img.shields.io/badge/platform-Windows%20x64-27272a?style=flat-square" alt="Platform" />
-  <img src="https://img.shields.io/badge/installer-免管理员安装-3f3f46?style=flat-square" alt="Installer" />
-  <img src="https://img.shields.io/badge/updater-签名自动更新-18181b?style=flat-square" alt="Updater" />
+  <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-27272a?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/architecture-OONE%20内核%20%2B%20Raw%20CDP-3f3f46?style=flat-square" alt="Architecture" />
+  <img src="https://img.shields.io/badge/package-~57.4%20MB%20零外部驱动-18181b?style=flat-square" alt="Package" />
 </p>
 
 <p>
-  <a href="https://github.com/MCxxxDT/BOSS-C/releases/download/v0.0.1-beta.1/BOSS-C_0.0.1-beta.1_x64-setup.exe"><strong>下载 Windows 安装包 (v0.0.1-beta.1)</strong></a>
+  <a href="https://github.com/MCxxxDT/BOSS-C/releases/download/v0.0.1-beta.1/BOSS-C_0.0.1-beta.1_x64-setup.exe"><strong>下载测试版安装包 (v0.0.1-beta.1)</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/MCxxxDT/BOSS-C/releases">查看全部发布版本</a>
+  <a href="#基础功能">基础功能</a>
+  &nbsp;·&nbsp;
+  <a href="#对比同类工具的优势">核心优势</a>
+  &nbsp;·&nbsp;
+  <a href="#特色界面与亮点展示">亮点展示</a>
+  &nbsp;·&nbsp;
+  <a href="#快速上手">快速上手</a>
 </p>
 
 </div>
 
----
-
-> 本仓库为 **BOSS-C 桌面客户端官方发布与在线更新通道**（仅托管安装包、展示素材与签名更新清单 `latest.json`，不包含项目源码）。
-
-## 下载与安装
-
-| 版本 | 适用平台 | 安装方式 | 下载地址 |
-| :--- | :--- | :--- | :--- |
-| **v0.0.1-beta.1**（内测首版） | Windows 10 / 11 (x64) | NSIS 免管理员安装向导 | [BOSS-C_0.0.1-beta.1_x64-setup.exe](https://github.com/MCxxxDT/BOSS-C/releases/download/v0.0.1-beta.1/BOSS-C_0.0.1-beta.1_x64-setup.exe) |
-
-1. 下载上方最新安装程序 `BOSS-C_0.0.1-beta.1_x64-setup.exe` 并双击运行。
-2. 全程支持当前用户免管理员目录安装，启动后自动驻守系统托盘。
-3. 后续版本可在客户端「**工作台设置 → 软件更新**」中一键检查并完成签名覆盖升级。
+<p align="center">
+  <img src="assets/preview-overview.png" width="92%" alt="BOSS-C 桌面工作台概览" />
+</p>
 
 ---
 
-## 界面预览
+> 本仓库为 **BOSS-C 桌面客户端发布与更新通道**（仅托管安装包、演示预览与签名更新清单 `latest.json`）。本项目旨在用于个人技术学习、AI Agent 工程实践与求职工作流研究。
+
+## BOSS-C 是什么
+
+**BOSS-C** 是一款基于自研 **OONE 运行时内核** 与 **原生 Raw CDP 协议** 构建的 Windows 桌面端 AI 求职辅助研究软件。它能够结合你的个人简历自动完成岗位筛选、按岗定制打招呼语与日常消息辅助回复，同时将每一条 AI 决策的思考过程、工具调用记录完全透明展示，并把发送简历、交换微信、谈薪约面等关键决策交由本人确认。
+
+| 项目 | 说明 |
+| :--- | :--- |
+| **底层架构** | 纯自研 **OONE 内核** + 原生 **Raw CDP** 协议直连本机 Chrome |
+| **软件形态** | 独立 Windows 桌面应用（免装编程环境，非浏览器插件） |
+| **安装包体积** | 约 **57.4 MB**（零外部自动化驱动下载，开箱即用） |
+| **AI 模型接入** | 支持**扫码免费接入模型**，也支持配置自定义大模型 API 接口 |
+| **核心导航** | 数据概览 · 岗位初筛 · 沟通会话 · 工作台设置 · 个人中心 |
+| **隐私与存储** | 账号凭证、聊天记录与求职数据均加密保存在本机用户目录，不上传第三方服务器 |
+
+---
+
+## 基础功能
+
+1. **在线简历与求职意向同步**
+   * 扫码登录 BOSS 后自动同步你的在线简历、期望职位与期望城市，无需在软件内重复填表。
+2. **后台扫岗与多维智能初筛**
+   * 按求职方向自动扫描岗位列表，结合硬性条件与 AI 语义评分（0–100 分）筛出匹配岗位，自动过滤不活跃 HR 与低匹配岗位，并输出避坑评估理由。
+3. **自动打招呼与稳妥限额控制**
+   * 对通过筛选的岗位按保守限额自动发起打招呼（默认 30 位/天稳妥起步，可按需调整），支持仅白天工作时段运行或先入待发队列。
+4. **独立会话上下文与白盒自动回复**
+   * **每个 HR 会话均拥有独立的上下文记忆**（绑定各自岗位 JD 与沟通历史，互不串线），自动巡检新消息并回复，或按每日上限温和跟进长期未回复的会话。
+   * **思考过程与工具调用全透明**：沟通流中由 AI 发出的每条消息均可点击展开，直接查看当时大模型的**思考过程、执行的工具动作、所用模型及策略规则包版本**，绝不做黑盒输出。
+5. **高敏操作人工审批与本人避让**
+   * 沟通会话按「待处理 / 待发送 / 已约面试 / 已换微信 / 已发简历 / 已静音」分类展示；涉及发送简历、交换微信、谈薪沟通、确认工作地点等高敏节点时，默认停在待确认栏由你点头后发出。
+   * 如需亲自与 HR 深度沟通，直接使用**手机 BOSS App** 回复即可，系统识别到本人回复后会自动静音该会话，避免 AI 继续插话。
+6. **数据概览与 6 阶段转化漏斗**
+   * 实时统计今日打招呼配额、扫描岗位数与 HR 来信数，并提供「对方已读 → 收到回复 → 已发简历 → 正向推进 → 已换微信 → 收到面试邀约」6 阶段转化漏斗。
+
+---
+
+## 对比同类工具的优势
+
+| 对比维度 | 同类自动化工具 / 脚本常见痛点 | BOSS-C 的核心优势 |
+| :--- | :--- | :--- |
+| **自研内核与轻量化** | 依赖重型第三方自动化框架，安装包常达 150–250 MB 且首次运行需再下上百 MB 驱动，易留自动化特征 | **纯自研 OONE 内核 + 原生 Raw CDP**：零外部驱动依赖，单包仅约 **57.4 MB**；直接走原生调试协议拟真交互、默认零网页脚本注入 |
+| **模型接入成本** | 必须自行注册并充值外部 API Key，新手配置门槛高 | 支持**扫码免费接入模型**，零额外费用即可体验完整流程；同时也兼容自定义大模型接口 |
+| **会话隔离与白盒透明** | 多为单轮提示或黑盒自动回复，发错了也不清楚 AI 的判断依据 | **每个对话独立上下文**，且每条 AI 回复支持点击展开**思考过程 + 工具调用记录**，决策全程可追溯 |
+| **按岗定制破冰** | 仅支持固定通用模板群发，同质化严重导致已读不回率高 | **按岗定制防幻觉招呼语**：结合目标岗位 JD 与你的真实简历生成针对性破冰语，严格约束不编造未写入简历的经历 |
+| **加密薪资识别** | 页面薪资遇到字体加密时易抓出乱码或直接跳过门槛，导致错投低薪岗 | **像素级加密薪资解码 + 失效拦截**：精准还原加密薪资数字；解码异常直接拦截该岗位，绝不跳过薪资底线瞎投 |
+| **防串线与防复读** | 断网超时易重复发同一句话，或切窗时把消息发错给别的 HR | **发前窗口三重核验 + 超时对账保护**：发信前核对会话锚点与岗位一致；发送超时先对账不盲目重发，高敏动作先过人工拍板 |
+| **隐私与排障** | 配置文件明文存 Key，出问题难排查且易泄漏个人隐私 | 凭证与数据全量本地加密隔离存储，支持一键导出**全脱敏诊断压缩包** |
+
+---
+
+## 特色界面与亮点展示
+
+### 1. 白盒 AI 透明度：点击展开大模型的思考过程与工具调用
+> 每个对话独立维护上下文；点开任意 `BOSS-C 助手` 消息，即可透明查看 **思考过程、执行动作（工具调用与评分来源）、模型与策略规则包版本、触发消息摘要（防编造事实隔离）以及系统提示词** 5 大区块，每一句打招呼或回复都清晰可控。
+
+<p align="center">
+  <img src="assets/preview-ai-trace.png" width="90%" alt="AI 思考过程与工具调用展开展示" />
+</p>
+
+### 2. 高敏动作人工拍板 + 手机端本人接管自动避让
+> 涉及谈薪、发简历、换微信等高敏回复时，系统自动在底部挂起**待人工确认审批栏**（确认执行 / 驳回）；当你在手机 BOSS App 亲自沟通后，对应会话自动标记为「人工跟进 · AI 已避让」。
+
+<p align="center">
+  <img src="assets/preview-conversations.png" width="90%" alt="高敏动作审批与本人避让展示" />
+</p>
+
+### 3. 四维量化初筛 + AI 语义避坑，以及 6 阶段转化复盘
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/preview-overview.png" alt="数据概览" /><br/>
-      <sub><strong>数据概览</strong> · 今日实时配额环与 6 阶段转化漏斗</sub>
-    </td>
-    <td width="50%" align="center">
       <img src="assets/preview-jobs.png" alt="岗位初筛" /><br/>
-      <sub><strong>岗位初筛</strong> · 四维硬规则打分与 AI 语义避坑评语</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/preview-conversations.png" alt="沟通会话" /><br/>
-      <sub><strong>沟通会话</strong> · 只读防串线保护与高敏动作人工审批</sub>
+      <sub><strong>岗位初筛</strong> · 岗位/公司/薪资/活跃度四维评分 + AI 避坑评语</sub>
     </td>
     <td width="50%" align="center">
       <img src="assets/preview-settings.png" alt="工作台设置" /><br/>
-      <sub><strong>工作台设置</strong> · 防封保守配额、策略开关与安全更新</sub>
+      <sub><strong>安全策略设置</strong> · 保守起步限额、零注入模式与模型配置</sub>
     </td>
   </tr>
 </table>
 
 ---
 
-## 核心特性
+## 快速上手
 
-* **极简 Liquid Glass 桌面工作台**：自适应深浅双主题、原生无边框桌面控制与系统托盘后台驻守。
-* **多维岗位初筛与避坑**：支持加密薪资解码、四维量化评分与大模型语义校准，筛掉低匹配与风险岗位。
-* **高敏操作人工拍板**：发送简历、交换微信、工作地点确认等敏感动作默认进入人工确认队列；侦测真人插话后自动秒静音，避免 AI 与本人抢话。
-* **本地隔离与签名自更新**：运行数据与凭据仅保存在本机用户目录，内置 Minisign 签名校验与 HTTPS 白名单更新源。
+1. **下载安装**：获取最新测试版安装包 [`BOSS-C_0.0.1-beta.1_x64-setup.exe`](https://github.com/MCxxxDT/BOSS-C/releases/download/v0.0.1-beta.1/BOSS-C_0.0.1-beta.1_x64-setup.exe)，按安装向导完成本地安装。
+2. **接入 AI 模型**：打开软件进入「**工作台设置 → AI 模型配置**」，扫码免费接入模型（或按需配置自定义大模型接口）。
+3. **扫码登录体验**：扫码登录账号并自动同步在线简历后，即可从低频保守配额开始体验全流程；所有高敏动作均可在「**沟通会话**」中人工确认。
+
+---
+
+## 学习研究与合规声明
+
+* **仅限个人学习与技术研究**：本项目是一个围绕 AI Agent、浏览器原生协议（Raw CDP）及桌面端工程实践构建的学习研究项目，**严禁**用于任何商业代投、批量群发骚扰、数据爬取倒卖、外挂脚本或任何违反法律法规及招聘平台服务条款的行为。
+* **克制节流与本地自治**：软件本身严格限制高频请求，不包含任何破解、绕过风控或对抗平台检测的功能；请使用者尊重平台规则与对方求职沟通体验，合理控制使用频率。如平台出现安全提示或验证要求，程序将自动暂停，请立即停止自动化测试。
 
 <details>
-<summary>客户端内置自动更新清单地址（供校验参考）</summary>
+<summary>客户端内置更新清单地址</summary>
 
 ```text
 https://github.com/MCxxxDT/BOSS-C/releases/latest/download/latest.json
