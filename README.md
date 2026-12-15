@@ -4,15 +4,15 @@
 
 <h1>BOSS-C</h1>
 
-<p><strong>基于自研 OONE 内核与原生 Raw CDP 的 AI 桌面求职辅助研究项目（Windows x64）</strong><br/>独立会话上下文 · 思考与工具调用全透明 · 按岗定制破冰 · 高敏动作人工拍板</p>
+<p><strong>基于全栈自研 OONE 内核的 AI 桌面求职辅助研究项目（Windows x64）</strong><br/>独立会话上下文 · 思考与工具调用全透明 · 按岗定制破冰 · 高敏动作人工拍板</p>
 
 <p>
   <a href="https://github.com/MCxxxDT/BOSS-C/releases/tag/v0.0.1-beta.1">
     <img src="https://img.shields.io/badge/version-v0.0.1--beta.1-18181b?style=flat-square" alt="Version" />
   </a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-27272a?style=flat-square" alt="Platform" />
-  <img src="https://img.shields.io/badge/architecture-OONE%20内核%20%2B%20Raw%20CDP-3f3f46?style=flat-square" alt="Architecture" />
-  <img src="https://img.shields.io/badge/package-~57.4%20MB%20零外部驱动-18181b?style=flat-square" alt="Package" />
+  <img src="https://img.shields.io/badge/%E6%9E%B6%E6%9E%84-OONE%20%E5%85%A8%E6%A0%88%E8%87%AA%E7%A0%94%E5%86%85%E6%A0%B8-3f3f46?style=flat-square" alt="Architecture" />
+  <img src="https://img.shields.io/badge/package-~57.4%20MB%20%E9%9B%B6%E5%A4%96%E9%83%A8%E9%A9%B1%E5%8A%A8-18181b?style=flat-square" alt="Package" />
 </p>
 
 <p>
@@ -39,11 +39,11 @@
 
 ## BOSS-C 是什么
 
-**BOSS-C** 是一款基于自研 **OONE 运行时内核** 与 **原生 Raw CDP 协议** 构建的 Windows 桌面端 AI 求职辅助研究软件。它能够结合你的个人简历自动完成岗位筛选、按岗定制打招呼语与日常消息辅助回复，同时将每一条 AI 决策的思考过程、工具调用记录完全透明展示，并把发送简历、交换微信、谈薪约面等关键决策交由本人确认。
+**BOSS-C** 是一款基于全栈自研 **OONE 内核**（内置原生 **Raw CDP** 协议驱动）构建的 Windows 桌面端 AI 求职辅助研究软件。它能够结合你的个人简历自动完成岗位筛选、按岗定制打招呼语与日常消息辅助回复，同时将每一条 AI 决策的思考过程、工具调用记录完全透明展示，并把发送简历、交换微信、谈薪约面等关键决策交由本人确认。
 
 | 项目 | 说明 |
 | :--- | :--- |
-| **底层架构** | 纯自研 **OONE 内核** + 原生 **Raw CDP** 协议直连本机 Chrome |
+| **底层架构** | 纯自研 **OONE 内核**（内置原生 **Raw CDP** 协议直连本机 Chrome） |
 | **软件形态** | 独立 Windows 桌面应用（免装编程环境，非浏览器插件） |
 | **安装包体积** | 约 **57.4 MB**（零外部自动化驱动下载，开箱即用） |
 | **AI 模型接入** | 支持**扫码免费接入模型**，也支持配置自定义大模型 API 接口 |
@@ -75,7 +75,7 @@
 
 | 对比维度 | 同类自动化工具 / 脚本常见痛点 | BOSS-C 的核心优势 |
 | :--- | :--- | :--- |
-| **自研内核与轻量化** | 依赖重型第三方自动化框架，安装包常达 150–250 MB 且首次运行需再下上百 MB 驱动，易留自动化特征 | **纯自研 OONE 内核 + 原生 Raw CDP**：零外部驱动依赖，单包仅约 **57.4 MB**；直接走原生调试协议拟真交互、默认零网页脚本注入 |
+| **自研内核与轻量化** | 依赖重型第三方自动化框架，安装包常达 150–250 MB 且首次运行需再下上百 MB 驱动，易留自动化特征 | **纯自研 OONE 内核（内置原生 Raw CDP 驱动）**：零外部驱动依赖，单包仅约 **57.4 MB**；直接走原生调试协议拟真交互、默认零网页脚本注入 |
 | **模型接入成本** | 必须自行注册并充值外部 API Key，新手配置门槛高 | 支持**扫码免费接入模型**，零额外费用即可体验完整流程；同时也兼容自定义大模型接口 |
 | **会话隔离与白盒透明** | 多为单轮提示或黑盒自动回复，发错了也不清楚 AI 的判断依据 | **每个对话独立上下文**，且每条 AI 回复支持点击展开**思考过程 + 工具调用记录**，决策全程可追溯 |
 | **按岗定制破冰** | 仅支持固定通用模板群发，同质化严重导致已读不回率高 | **按岗定制防幻觉招呼语**：结合目标岗位 JD 与你的真实简历生成针对性破冰语，严格约束不编造未写入简历的经历 |
